@@ -1,0 +1,22 @@
+Welcome to the Annotopia wiki!
+
+Cloning Annotopia
+
+#!/bin/sh
+echo "-------------------"
+echo " Cloning Annotopia"
+echo "-------------------"
+mkdir AnnotopiaInstance
+cd AnnotopiaInstance
+git clone https://github.com/Annotopia/Annotopia.git
+mkdir commonsemantics
+cd commonsemantics
+git clone https://github.com/commonsemantics/CsCommons.git
+git clone https://github.com/commonsemantics/CsAgents.git
+git clone https://github.com/commonsemantics/CsUsers.git
+git clone https://github.com/commonsemantics/CsGroups
+git clone https://github.com/commonsemantics/CsSystems.git
+git clone https://github.com/commonsemantics/CsSecurityDashboard.git
+cd ..
+cd ..
+
