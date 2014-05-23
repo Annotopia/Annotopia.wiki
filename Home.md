@@ -2,7 +2,7 @@ Welcome to the Annotopia wiki!
 
 Cloning Annotopia
 
-		#!/bin/sh
+	#!/bin/sh
 	echo "-------------------"
 	echo " Cloning Annotopia"
 	echo "-------------------"
