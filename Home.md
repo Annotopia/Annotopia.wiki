@@ -2,13 +2,15 @@ Welcome to the Annotopia wiki!
 
 Cloning Annotopia
 
-	#!/bin/sh
+		#!/bin/sh
 	echo "-------------------"
 	echo " Cloning Annotopia"
 	echo "-------------------"
 	mkdir AnnotopiaInstance
 	cd AnnotopiaInstance
 	git clone https://github.com/Annotopia/Annotopia.git
+	git clone https://github.com/Annotopia/AtDataCruncher.git
+	git clone https://github.com/Annotopia/AtSmartStorage.git
 	mkdir commonsemantics
 	cd commonsemantics
 	git clone https://github.com/commonsemantics/CsCommons.git
@@ -19,4 +21,3 @@ Cloning Annotopia
 	git clone https://github.com/commonsemantics/CsSecurityDashboard.git
 	cd ..
 	cd ..
-
