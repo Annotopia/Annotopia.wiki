@@ -3,7 +3,7 @@ Welcome to the Annotopia wiki!
 Cloning Annotopia
 
 	#!/bin/sh
-	echo "-------------------"
+	# Cloning the full Annotopia
 	echo " Cloning Annotopia"
 	echo "-------------------"
 	mkdir AnnotopiaInstance
