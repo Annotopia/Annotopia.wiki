@@ -21,5 +21,5 @@ Cloning Annotopia
 	git clone https://github.com/commonsemantics/CsSecurityDashboard.git
 	cd ..
 	cd ..
-        echo " Annotopia Cloned"
+	echo " Annotopia Cloned"
 	echo "-------------------"
