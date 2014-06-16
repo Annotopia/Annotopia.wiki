@@ -23,6 +23,9 @@ The Annotopia external configuration file (Annotopia-config.properties) allows t
 	annotopia.storage.triplestore.user=dba
 	annotopia.storage.triplestore.pass=dba
 
+	# The Named Graph storing annotation provenance metadata
+	annotopia.storage.uri.graph.provenance=annotopia:graphs:provenance
+
 
 #### Customization of Users/Groups/Systems plugins
 
