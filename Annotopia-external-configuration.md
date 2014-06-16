@@ -1,5 +1,13 @@
 The Annotopia external configuration file (Annotopia-config.properties) allows to externalize the configuration of the Annotopia server so that the code does not have to be re-build after each configuration change.
 
+#### This server details
+
+	# This server location/details
+	# ----------------------------------------------------------------
+	grails.server.protocol=http
+	grails.server.port.http=8090
+	grails.server.host=localhost
+
 #### Storage systems properties
 
 	# MySQL
