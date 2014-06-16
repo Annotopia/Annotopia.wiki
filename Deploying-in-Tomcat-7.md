@@ -33,3 +33,5 @@ By default, Tomcat is assigned a very little PermGen memory for the running proc
     # http://wiki.apache.org/tomcat/FAQ/Memoryhttp://wiki.apache.org/tomcat/FAQ/Memory
     export CATALINA_OPTS="$CATALINA_OPTS -XX:MaxPermSize=256m"
 
+#### Configure Annotopia
+In order for Annotopia to work properly, it is necessary to include the external configuration file ([Annotopia-config.properties](Annotopia-external-configuration)) in the Tomcat classpath. There is probably a better way of doing this but copying the file into the **tomcat7/lib** directory works fine.
