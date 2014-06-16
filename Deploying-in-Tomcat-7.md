@@ -16,7 +16,7 @@ In order to access Annotopia at _/_ and _ROOT_ at _/ROOT_, the following few lin
     </Context>
 
 #### Increasing the memory
-By default, Tomcat is assigned a very little PermGen memory for the running process. To avoid _java.lang.OutOfMemoryError: PermGen space_ errors, we increase the amount of memory by creating the **setenv.sh** file in the **tomcat7/bin** directory:
+By default, Tomcat is assigned a very little PermGen memory for the running process. To avoid _java.lang.OutOfMemoryError: PermGen space_ errors, we increase the amount of memory by creating the **setenv.sh** file in the **tomcat7/bin** directory.
 
     #! /bin/sh
 
