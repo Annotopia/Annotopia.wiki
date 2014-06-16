@@ -36,22 +36,22 @@ The Annotopia external configuration file (Annotopia-config.properties) allows t
 	org.commonsemantics.grails.persons.model.field.lastName			= hide
 	org.commonsemantics.grails.persons.model.field.country			= hide
 	org.commonsemantics.grails.persons.model.field.affiliation		= hide
-	org.commonsemantics.grails.persons.model.field.uris			= show
+	org.commonsemantics.grails.persons.model.field.uris     		= show
 
-	# org.commonsemantics.grails.persons.model.fields.mandatory 		=['firstName','lastName','affiliation','country']
+	# org.commonsemantics.grails.persons.model.fields.mandatory		= ['firstName','lastName','affiliation','country']
 
 	# Customization Softwares properties
 	# - hide: will hide the property in the application
 	# - missing or any other value: will show the property
 	# ----------------------------------------------------------------
 
-	org.commonsemantics.grails.software.model.fields.mandatory 		= ['name','ver']
+	org.commonsemantics.grails.software.model.fields.mandatory		= ['name','ver']
 
 	# Customization Groups properties
 	# - hide: will hide the property in the application
 	# - missing or any other value: will show the property
 	# ----------------------------------------------------------------
-	org.commonsemantics.grails.groups.model.field.name			= show
+	org.commonsemantics.grails.groups.model.field.name      		= show
 	org.commonsemantics.grails.groups.model.field.shortName			= show
 	org.commonsemantics.grails.groups.model.field.description		= show
 
