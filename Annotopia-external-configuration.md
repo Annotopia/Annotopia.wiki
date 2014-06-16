@@ -1,0 +1,1 @@
+Annotopia external configuration  
