@@ -1,14 +1,12 @@
 The Annotopia external configuration file (Annotopia-config.properties) allows to externalize the configuration of the Annotopia server so that the code does not have to be re-build after each configuration change.
 
-#### Relational Storage properties
+#### Storage systems properties
 
 	# MySQL
 	# ----------------------------------------------------------------
 	dataSource.username = root
 	dataSource.password = passwordhere
 	dataSource.url = jdbc:mysql://localhost/Annotopia?useUnicode=true&characterEncoding=UTF-8
-
-#### Triple Store Storage properties
 
 	# Virtuoso triple store
 	# ----------------------------------------------------------------
