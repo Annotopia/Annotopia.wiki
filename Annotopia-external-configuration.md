@@ -71,3 +71,13 @@ These are used to generate and consume JSON-LD content
 	annotopia.jsonld.annotopia.context=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json
 	annotopia.jsonld.annotopia.framing=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaFrame.json
 	annotopia.jsonld.annotopia.framinglight=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaFrameLight.json
+
+#### Branding	# Displaying details
+
+	annotopia.general.copyright.label = Mass General Hospital
+	annotopia.general.copyright.link = http://annotationframework.org
+
+	annotopia.general.about.title = Annotopia
+	annotopia.general.about.link = http://annotationframework.org
+
+
