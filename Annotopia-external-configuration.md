@@ -1,1 +1,42 @@
-Annotopia external configuration  
+The Annotopia external configuration file (Annotopia-config.properties) allows to externalize the configuration of the Annotopia server so that the code does not have to be re-build after each configuration change.
+
+	# Storage properties
+        # MySQL
+	dataSource.username = root
+	dataSource.password = passwordhere
+	dataSource.url = jdbc:mysql://localhost/Annotopia?useUnicode=true&characterEncoding=UTF-8
+
+Customization of the plugins: Users/Groups/Systems
+
+	# Customization Person properties
+	# - hide: will hide the property in the application
+	# - missing or any other value: will show the property
+	# ----------------------------------------------------------------
+	org.commonsemantics.grails.persons.model.field.title			= hide
+	org.commonsemantics.grails.persons.model.field.firstName		= hide
+	org.commonsemantics.grails.persons.model.field.middleName		= hide
+	org.commonsemantics.grails.persons.model.field.lastName			= hide
+	org.commonsemantics.grails.persons.model.field.country			= hide
+	org.commonsemantics.grails.persons.model.field.affiliation		= hide
+	org.commonsemantics.grails.persons.model.field.uris				= show
+
+	# org.commonsemantics.grails.persons.model.fields.mandatory 		=['firstName','lastName','affiliation','country']
+
+	# Customization Software properties
+	# - hide: will hide the property in the application
+	# - missing or any other value: will show the property
+	# ----------------------------------------------------------------
+
+	org.commonsemantics.grails.software.model.fields.mandatory 		= ['name','ver']
+
+	# Customization Group properties
+	# - hide: will hide the property in the application
+	# - missing or any other value: will show the property
+	# ----------------------------------------------------------------
+	org.commonsemantics.grails.groups.model.field.name				= show
+	org.commonsemantics.grails.groups.model.field.shortName			= show
+	org.commonsemantics.grails.groups.model.field.description		= show
+
+	org.commonsemantics.grails.groups.model.fields.mandatory 		= ['name','description']
+
+	#org.commonsemantics.grails.systems.model.field.secretkey = hide
