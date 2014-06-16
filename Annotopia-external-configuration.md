@@ -8,6 +8,15 @@ The Annotopia external configuration file (Annotopia-config.properties) allows t
 	dataSource.password = passwordhere
 	dataSource.url = jdbc:mysql://localhost/Annotopia?useUnicode=true&characterEncoding=UTF-8
 
+#### Triple Store Storage properties
+
+	# Virtuoso triple store
+	# ----------------------------------------------------------------
+	annotopia.storage.triplestore.host=jdbc:virtuoso://localhost:1111
+	annotopia.storage.triplestore.user=dba
+	annotopia.storage.triplestore.pass=dba
+
+
 #### Customization of Users/Groups/Systems plugins
 
 	# Customization Person properties
