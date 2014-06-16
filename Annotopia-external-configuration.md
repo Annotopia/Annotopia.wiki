@@ -61,3 +61,13 @@ The Annotopia external configuration file (Annotopia-config.properties) allows t
 	# - hide: will hide the property in the application
 	# - missing or any other value: will show the property
 	#org.commonsemantics.grails.systems.model.field.secretkey		= hide
+
+#### JSON-LD references
+These are used to generate and consume JSON-LD content
+
+	# JSON-LD references
+	annotopia.jsonld.openannotation.context=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json
+	annotopia.jsonld.openannotation.framing=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAFrame.json
+	annotopia.jsonld.annotopia.context=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json
+	annotopia.jsonld.annotopia.framing=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaFrame.json
+	annotopia.jsonld.annotopia.framinglight=https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaFrameLight.json
