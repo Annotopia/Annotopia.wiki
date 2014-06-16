@@ -1,4 +1,4 @@
-Welcome to the Annotopia wiki!
+### Using Annotopia
 
 * [Cloning Annotopia](Cloning Annotopia)
 * [Building Annotopia](Building-Annotopia)
