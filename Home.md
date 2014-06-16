@@ -1,4 +1,5 @@
 Welcome to the Annotopia wiki!
 
-* [Cloning and Building Annotopia](Cloning-And-Building-Annotopia)
+* [Cloning Annotopia](Cloning Annotopia)
+* [Building Annotopia](Building-Annotopia)
 * [Deploying in Tomcat 7](Deploying-in-Tomcat-7)
