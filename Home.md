@@ -19,7 +19,7 @@ Cloning Annotopia
 	git clone https://github.com/commonsemantics/CsGroups
 	git clone https://github.com/commonsemantics/CsSystems.git
 	git clone https://github.com/commonsemantics/CsSecurityDashboard.git
-        git clone https://github.com/commonsemantics/CsOauth.git
+	git clone https://github.com/commonsemantics/CsOauth.git
 	cd ..
 	cd ..
 	echo " Annotopia Cloned"
