@@ -28,7 +28,7 @@ Annotopia is a project composed of several different Grails modules. To make you
 **Note**: In principle not all the modules are necessary for Annotopia to work. It is also possible to configure Annotopia in a lighter mode. 
 
 ##### Building Annotopia
-Once completed the above script it is sufficient to run the following:
+Once completed the above script (and making sure that Grails 2.2.1 is installed) it is sufficient to run the following:
 
         #!/bin/sh
         cd AnnotopiaInstance
