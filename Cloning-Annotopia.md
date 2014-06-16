@@ -1,6 +1,6 @@
 Annotopia is a project composed of several different Grails modules. To make your (and our) life easier we wrote a shell script that take care of the cloning and the organization of all the needed modules:
 
-Cloning Annotopia
+##### Annotopia Cloning Shell Script
 
 	#!/bin/sh
 	# Cloning the full Annotopia
