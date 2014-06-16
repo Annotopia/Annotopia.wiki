@@ -7,7 +7,7 @@ The Annotopia external configuration file (Annotopia-config.properties) allows t
 	grails.server.protocol=http
 	grails.server.port.http=8090
 	grails.server.host=localhost
-        grails.server.port.https=
+	grails.server.port.https=
         
 #### Storage systems properties
 
