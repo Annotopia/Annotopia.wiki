@@ -5,7 +5,6 @@ Once completed the [cloning script](Cloning-And-Building-Annotopia) (and making 
         cd Annotopia
         grails war
         cd ..
-        cp Annotopia/target/Annotopia-0.1.war ./Annotopia.war
-        rm Annotopia/target/Annotopia-0.1.war
+        mv Annotopia/target/Annotopia-0.1.war ./Annotopia.war
 
 The war file will be in the directory **AnnotopiaInstance/**
