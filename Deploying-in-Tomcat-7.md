@@ -6,7 +6,7 @@ The **Annotopia.war** file can be dropped in the webapps directory.
 #### Configuring the WAR as Root
 In order to access Annotopia at _/_ and _ROOT_ at _/ROOT_, the following few lines have to be copied in the **&lt;Host&gt;** section of **conf/server.xml**.
 
-**conf/server.xml**
+**:: conf/server.xml**
 
     <Context path="" docBase="Annotopia">
         <!-- Default set of monitored resources -->
@@ -20,7 +20,7 @@ In order to access Annotopia at _/_ and _ROOT_ at _/ROOT_, the following few lin
 #### Increasing the memory
 By default, Tomcat is assigned a very little PermGen memory for the running process. To avoid _java.lang.OutOfMemoryError: PermGen space_ errors, we increase the amount of memory by creating the in the **tomcat7/bin** directory **setenv.sh** file.
 
-**bin/setenv.sh**
+**:: bin/setenv.sh**
 
     #! /bin/sh
 
