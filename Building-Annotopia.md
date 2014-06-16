@@ -4,5 +4,8 @@ Once completed the [cloning script](Cloning-And-Building-Annotopia) (and making 
         cd AnnotopiaInstance
         cd Annotopia
         grails war
+        cd ..
+        cp Annotopia/target/Annotopia-0.1.war ./Annotopia.war
+        rm Annotopia/target/Annotopia-0.1.war
 
-The war file will be in the directory **AnnotopiaInstance/Annotopia/target**
+The war file will be in the directory **AnnotopiaInstance/**
