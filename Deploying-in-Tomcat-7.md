@@ -12,7 +12,7 @@ In order to access Annotopia at _/_ and _ROOT_ at _/ROOT_, the following few lin
         <!-- Default set of monitored resources -->
         <WatchedResource>WEB-INF/web.xml</WatchedResource>
     </Context>
-    <Context path="ROOT" docBase="ROOT">
+    <Context path="/ROOT" docBase="ROOT">
         <!-- Default set of monitored resources -->
         <WatchedResource>WEB-INF/web.xml</WatchedResource>
     </Context>
