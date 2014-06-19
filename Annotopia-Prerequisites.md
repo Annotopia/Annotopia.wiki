@@ -10,7 +10,10 @@ First steps:
 The Annotopia application requires a servlet container to work. I would recommend installing Tomcat7. Tomcat6 has been also tested successfully.
 
 #### MySQL database Installation 
-Annotopia uses the MySQL relation detabase for managing users, people, systems, authentication tokens...
+Annotopia uses the MySQL relation detabase for managing users, people, systems, authentication tokens and more. 
+
+On Mac Os X 10.9.2
+* Follow these instructions http://www.macminivault.com/mysql-mavericks/
 
 #### Virtuoso Open Source 6.1.8 Installation 
 Virtuoso is the Triple Store that Annotopia uses to store annotation.
