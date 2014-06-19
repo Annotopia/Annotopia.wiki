@@ -4,7 +4,7 @@
 
 ### Using Annotopia
 
-* [Setup for Annotopia] (Annotopia-Prerequisites) [TODO]
+* [Setup for Annotopia] (Annotopia-Prerequisites)
 * [Cloning Annotopia](Cloning-Annotopia)
 * [Building Annotopia](Building-Annotopia)
 * [Configure Annotopia](Annotopia-external-configuration)
