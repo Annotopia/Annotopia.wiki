@@ -14,6 +14,6 @@
 ### Developing Annotopia
 
 * [Setup for Annotopia] (Annotopia-Prerequisites)
-* [Setting up Eclipse/GG] (Annotopia-Development-Environment)
+* [Setting up Eclipse/GG] (Annotopia-Development-Environment) [TODO]
 * [Cloning Annotopia](Cloning Annotopia)
 * [TODO] ...
