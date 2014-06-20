@@ -13,5 +13,6 @@
 
 ### Developing Annotopia
 
+* [Setup for Annotopia] (Annotopia-Prerequisites)
 * [Cloning Annotopia](Cloning Annotopia)
 * [TODO] ...
