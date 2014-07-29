@@ -219,7 +219,7 @@ Indented:
 	}
 
 
-#### 5. Comment on a PDF fragment by 'other' applications	
+#### 5. Comment on a PDF fragment by 'other' application (NI)	
 	
     curl -i -X POST http://localhost:8090/s/annotation -H "Content-Type: application/json" \
 	 -d'{"apiKey":"df468dae-2f38-4a2b-86be-7924dda2898f","outCmd":"frame","item":{"@context":"https://raw2.github.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id":"urn:temp:3","@type":"oa:Annotation","hasBody":[{"@type":["cnt:ContentAsText","dctypes:Text"],"cnt:chars":"AO is an open ontology in OWL-DL for annotating scientific documents on the web. AO supports both human and algorithmic content annotation. It enables “stand-off” or independent metadata anchored to specific positions in a web document by any one of several methods. In AO, the document may be annotated but is not required to be under update control of the annotator. AO contains a provenance model to support versioning, and a set model for specifying groups and containers of annotation.","dc:format":"text/plain"}],"motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-07-29T17:04:11-5000","serializedBy":"urn:application:other","serializedAt":"2014-07-29T17:05:11-5000","hasTarget":[{"@id":"urn:utopia:2041-1480-2-S2-S4","@type":"dctypes:Text","format":"application/pdf","http://purl.org/vocab/frbr/core#embodimentOf":{"http://prismstandard.org/namespaces/basic/2.0/doi":"10.1186/2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPII":"2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPubMedCentralId":"PMC3102893","http://purl.org/spar/fabio#hasPubMedId":"21624159"}}]}}'
