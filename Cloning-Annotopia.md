@@ -16,7 +16,7 @@ Annotopia is a project composed of several different Grails modules. To make you
 	git clone https://github.com/commonsemantics/CsCommons.git
 	git clone https://github.com/commonsemantics/CsAgents.git
 	git clone https://github.com/commonsemantics/CsUsers.git
-	git clone https://github.com/commonsemantics/CsGroups
+	git clone https://github.com/commonsemantics/CsGroups.git
 	git clone https://github.com/commonsemantics/CsSystems.git
 	git clone https://github.com/commonsemantics/CsSecurityDashboard.git
 	git clone https://github.com/commonsemantics/CsOauth.git
