@@ -86,4 +86,67 @@ Indented
 
 #### 2. Highlight on a fragment
 
+    curl -i -X POST http://localhost:8090/s/annotation \
+            -H "Content-Type: application/json" \
+            -H 'Authorization: Bearer caeb2990-248f-11e4-8c21-0800200c9a66' \
+            -d '{"apiKey":"164bb0e0-248f-11e4-8c21-0800200c9a66","outCmd":"frame","item":{"@context":"https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id":"urn:temp:3","@type":"oa:Annotation","motivatedBy":"oa:highlighting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-07-28T21:17:11-5000","serializedBy":"urn:application:domeo","serializedAt":"2014-07-28T21:19:51-5000","hasTarget":[{"@id":"urn:temp:4","@type":"oa:SpecificResource","hasSelector":{"@type":"oa:TextQuoteSelector","exact":"Annotation Ontology (AO)","prefix":"This paper presents ","suffix":", an open ontology in OWL-DL for annotating scientific "},"hasSource":{"@id":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/","@type":"dctypes:Text","format":"text/html","http://purl.org/vocab/frbr/core#embodimentOf":{"http://prismstandard.org/namespaces/basic/2.0/doi":"10.1186/2041-1480-2-S2-S4","http://purl.org/spar/fabio#hasPII":"2041-1480-2-S2-S4"}}}],"permissions":{"read":["user:http://orcid.org/0000-0002-5156-2703"],"admin":["user:http://orcid.org/0000-0002-5156-2703"],"update":["user:http://orcid.org/0000-0002-5156-2703"],"delete":["user:http://orcid.org/0000-0002-5156-2703"],"comment":["user:http://orcid.org/0000-0002-5156-2703"]}}}'
+
+Indented:
+
+	{
+		"apiKey": "164bb0e0-248f-11e4-8c21-0800200c9a66",
+		"outCmd": "frame",
+		"item": {
+			"@context": "https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json",
+			"@id": "urn:temp:3",
+			"@type": "oa:Annotation",
+			"motivatedBy": "oa:highlighting",
+			"annotatedBy": {
+				"@id": "http://orcid.org/0000-0002-5156-2703",
+				"@type": "foaf:Person",
+				"foaf:name": "Paolo Ciccarese"
+			},
+			"annotatedAt": "2014-07-28T21:17:11-5000",
+			"serializedBy": "urn:application:domeo",
+			"serializedAt": "2014-07-28T21:19:51-5000",
+			"hasTarget": [
+				{
+					"@id": "urn:temp:4",
+					"@type": "oa:SpecificResource",
+					"hasSelector": {
+						"@type": "oa:TextQuoteSelector",
+						"exact": "Annotation Ontology (AO)",
+						"prefix": "This paper presents ",
+						"suffix": ", an open ontology in OWL-DL for annotating scientific "
+					},
+					"hasSource": {
+						"@id": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102893/",
+						"@type": "dctypes:Text",
+						"format": "text/html",
+						"http://purl.org/vocab/frbr/core#embodimentOf": {
+							"http://prismstandard.org/namespaces/basic/2.0/doi": "10.1186/2041-1480-2-S2-S4",
+							"http://purl.org/spar/fabio#hasPII": "2041-1480-2-S2-S4"
+						}
+					}
+				}
+			],
+			"permissions": {
+				"read": [
+					"user:http://orcid.org/0000-0002-5156-2703"
+				],
+				"admin": [
+					"user:http://orcid.org/0000-0002-5156-2703"
+				],
+				"update": [
+					"user:http://orcid.org/0000-0002-5156-2703"
+				],
+				"delete": [
+					"user:http://orcid.org/0000-0002-5156-2703"
+				],
+				"comment": [
+					"user:http://orcid.org/0000-0002-5156-2703"
+				]
+			}
+		}
+	}
 
