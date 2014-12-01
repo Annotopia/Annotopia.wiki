@@ -14,6 +14,7 @@ Annotopia is a project composed of several different Grails modules. To make you
 	git clone https://github.com/Annotopia/AtConnectors.git
 	git clone https://github.com/Annotopia/CnBioPortalConnector.git
 	git clone https://github.com/Annotopia/CnNifConnector.git
+	git clone https://github.com/Annotopia/CnEbiConnector.git
 	git clone https://github.com/Annotopia/CnPubMedConnector.git
 	mkdir commonsemantics
 	cd commonsemantics
