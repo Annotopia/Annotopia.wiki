@@ -8,6 +8,7 @@ Test One, Open Annotation, No Permissions, Tagging
 |---|---|
 |  Client |  Utopia |
 |  Motivation | tagging  |
+|  Target |  Text fragment |
 |  Bodies #| 1 Semantic Tags | 
 |  Creator | Person  | 
 
@@ -80,6 +81,7 @@ Test One, Open Annotation, No Permissions, Tagging
 |---|---|
 |  Client |  Domeo |
 |  Motivation | tagging  |
+|  Target |  Text fragment |
 |  Bodies #| 2 Semantic Tags | 
 |  Creator | Person  | 
 
@@ -145,4 +147,28 @@ Test One, Open Annotation, No Permissions, Tagging
         ]
     }
 }
+```
+
+### 3. A semantic tags on an image
+
+#### Summary
+
+|  Feature |  Value |  
+|---|---|
+|  Client |  Domeo |
+|  Motivation | tagging  |
+|  Target |  Image |
+|  Bodies #| 2 Semantic Tags | 
+|  Creator | Person  | 
+
+#### CURL
+
+    curl -i -X POST http://localhost:8090/s/annotation -H "Content-Type: application/json" \
+	 -d''
+
+#### Payload
+
+```
+
+
 ```
