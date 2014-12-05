@@ -1,3 +1,16 @@
+### 1. One semantic tags on a text fragment
+
+#### Summary
+
+|  Feature |  Value |  
+|---|---|
+|  Client |  Domeo |
+|  Motivation | tagging  |
+|  Bodies #| 1 Semantic Tags | 
+|  Creator | Person  | 
+
+#### CURL
+
 ### 2. Two semantic tags on a text fragment
 
 #### Summary
