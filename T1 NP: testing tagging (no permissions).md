@@ -1,10 +1,10 @@
-### 1. One semantic tags on a text fragment
+### 1. One semantic tag on a text fragment
 
 #### Summary
 
 |  Feature |  Value |  
 |---|---|
-|  Client |  Domeo |
+|  Client |  Utopia |
 |  Motivation | tagging  |
 |  Bodies #| 1 Semantic Tags | 
 |  Creator | Person  | 
