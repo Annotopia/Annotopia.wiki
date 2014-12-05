@@ -1,4 +1,4 @@
-Test One, Open Annotation, No Permissions
+Test One, Open Annotation, No Permissions, Tagging
 
 ### 1. A semantic tag on a text fragment
 
