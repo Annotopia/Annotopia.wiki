@@ -164,11 +164,46 @@ Test One, Open Annotation, No Permissions, Tagging
 #### CURL
 
     curl -i -X POST http://localhost:8090/s/annotation -H "Content-Type: application/json" \
-	 -d''
+	 -d'{"apiKey":"164bb0e0-248f-11e4-8c21-0800200c9a66","outCmd":"frame","item":{"@context":"https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id":"urn:temp:3","@type":"oa:Annotation","hasBody":[{"@id":"http://purl.obolibrary.org/obo/PR_000004168","@type":"oa:SemanticTag","rdfs:label":"amyloid beta A4 protein"}],"motivatedBy":"oa:tagging","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-12-05T14:25:16-0500","serializedBy":"urn:application:domeo","serializedAt":"2014-07-28T20:57:11-5000","hasTarget":[{"@id":"urn:domeoclient:uuid:84FF79ED-D9A5-44EF-84F3-2B06DBD3D3CD","@type":"oa:SpecificResource","hasSource":{"@id":"http://upload.wikimedia.org/wikipedia/commons/e/e5/PBB_Protein_APP_image.jpg","@type":"dctypes:StillImage","format":"image/jpeg"},"hasScope":"http://en.wikipedia.org/wiki/Amyloid_precursor_protein"}]}}'
 
 #### Payload
 
 ```
-
-
+{
+    "apiKey": "164bb0e0-248f-11e4-8c21-0800200c9a66",
+    "outCmd": "frame",
+    "item": {
+        "@context": "https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json",
+        "@id": "urn:temp:3",
+        "@type": "oa:Annotation",
+        "hasBody": [
+            {
+                "@id": "http://purl.obolibrary.org/obo/PR_000004168",
+                "@type": "oa:SemanticTag",
+                "rdfs:label": "amyloid beta A4 protein"
+            }
+        ],
+        "motivatedBy": "oa:tagging",
+        "annotatedBy": {
+            "@id": "http://orcid.org/0000-0002-5156-2703",
+            "@type": "foaf:Person",
+            "foaf:name": "Paolo Ciccarese"
+        },
+        "annotatedAt": "2014-12-05T14:25:16-0500",
+        "serializedBy": "urn:application:domeo",
+        "serializedAt": "2014-07-28T20:57:11-5000",
+        "hasTarget": [
+            {
+                "@id": "urn:domeoclient:uuid:84FF79ED-D9A5-44EF-84F3-2B06DBD3D3CD",
+                "@type": "oa:SpecificResource",
+                "hasSource": {
+                    "@id": "http://upload.wikimedia.org/wikipedia/commons/e/e5/PBB_Protein_APP_image.jpg",
+                    "@type": "dctypes:StillImage",
+                    "format": "image/jpeg"
+                },
+                "hasScope": "http://en.wikipedia.org/wiki/Amyloid_precursor_protein"
+            }
+        ]
+    }
+}
 ```
