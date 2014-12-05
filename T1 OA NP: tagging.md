@@ -158,7 +158,7 @@ Test One, Open Annotation, No Permissions, Tagging
 |  Client |  Domeo |
 |  Motivation | tagging  |
 |  Target |  Image |
-|  Bodies | 2 Semantic Tags | 
+|  Bodies | 1 Semantic Tags | 
 |  Creator | Person  | 
 
 #### CURL
