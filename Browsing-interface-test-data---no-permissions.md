@@ -270,4 +270,72 @@ Indented:
 		}
 	}
 
+#### 6. Two semantic tags on a text fragment
+
+    curl -i -X POST http://localhost:8090/s/annotation -H "Content-Type: application/json" \
+	 -d'{"apiKey":"164bb0e0-248f-11e4-8c21-0800200c9a66","outCmd":"frame","item":{"@context":"https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json","@id":"urn:temp:3","hasBody":[{"@id":"http://ontology.neuinfo.org/NIF/BiomaterialEntities/NIF-Molecule.owl#nlx_mol_20090709","@type":"oa:SemanticTag","rdfs:label":"Beta-Amyloid 42","at:source":{"@id":"http://data.bioontology.org/ontologies/NIFSTD","rdfs:label":"Neuroscience Information Framework (NIF) Standard Ontology"}},{"@id":"http://ontology.neuinfo.org/NIF/BiomaterialEntities/NIF-Molecule.owl#sao1143333050","@type":"oa:SemanticTag","rdfs:label":"Amyloid Precursor Protein","at:source":{"@id":"http://data.bioontology.org/ontologies/NIFSTD","rdfs:label":"Neuroscience Information Framework (NIF) Standard Ontology"}}],"motivatedBy":"oa:commenting","annotatedBy":{"@id":"http://orcid.org/0000-0002-5156-2703","@type":"foaf:Person","foaf:name":"Paolo Ciccarese"},"annotatedAt":"2014-07-28T20:56:11-5000","serializedBy":"urn:application:domeo","serializedAt":"2014-07-28T20:57:11-5000","hasTarget":[{"@id":"urn:domeoclient:uuid:B597A08B-095D-4754-8F8B-0DD8E9E1F519","@type":"oa:SpecificResource","hasSource":{"@id":"http://www.ncbi.nlm.nih.gov/pubmed/7758106","@type":"dctypes:Text","format":"text/html","http://purl.org/dc/terms/title":"beta-Amyloid precursor protein-deficient mice show reactive gliosis and decreased locomotor activity.","http://purl.org/vocab/frbr/core#embodimentOf":{"http://purl.org/spar/fabio#hasPubMedId":"7758106","http://purl.org/dc/terms/title":"beta-Amyloid precursor protein-deficient mice show reactive gliosis and decreased locomotor activity."}},"hasSelector":{"@type":"oa:TextQuoteSelector","exact":"beta-amyloid precursor protein (APP)","prefix":"In several pedigrees of early onset familial Alzheimer's disease (FAD), point mutations in the ","suffix":" gene are genetically linked to the disease. This finding implicates APP in the pathogenesis of Alzheimer's disease in these individuals. To understand the in vivo function of APP and its processing, we have generated an APP-null mutation in mice. Homozy"}}]}}'
+
+Indented:
+```
+{
+    "apiKey": "164bb0e0-248f-11e4-8c21-0800200c9a66",
+    "outCmd": "frame",
+    "item": {
+        "@context": "https://raw.githubusercontent.com/Annotopia/AtSmartStorage/master/web-app/data/OAContext.json",
+        "@id": "urn:temp:3",
+        "hasBody": [
+            {
+                "@id": "http://ontology.neuinfo.org/NIF/BiomaterialEntities/NIF-Molecule.owl#nlx_mol_20090709",
+                "@type": "oa:SemanticTag",
+                "rdfs:label": "Beta-Amyloid 42",
+                "at:source": {
+                    "@id": "http://data.bioontology.org/ontologies/NIFSTD",
+                    "rdfs:label": "Neuroscience Information Framework (NIF) Standard Ontology"
+                }
+            },
+            {
+                "@id": "http://ontology.neuinfo.org/NIF/BiomaterialEntities/NIF-Molecule.owl#sao1143333050",
+                "@type": "oa:SemanticTag",
+                "rdfs:label": "Amyloid Precursor Protein",
+                "at:source": {
+                    "@id": "http://data.bioontology.org/ontologies/NIFSTD",
+                    "rdfs:label": "Neuroscience Information Framework (NIF) Standard Ontology"
+                }
+            }
+        ],
+        "motivatedBy": "oa:commenting",
+        "annotatedBy": {
+            "@id": "http://orcid.org/0000-0002-5156-2703",
+            "@type": "foaf:Person",
+            "foaf:name": "Paolo Ciccarese"
+        },
+        "annotatedAt": "2014-07-28T20:56:11-5000",
+        "serializedBy": "urn:application:domeo",
+        "serializedAt": "2014-07-28T20:57:11-5000",
+        "hasTarget": [
+            {
+                "@id": "urn:domeoclient:uuid:B597A08B-095D-4754-8F8B-0DD8E9E1F519",
+                "@type": "oa:SpecificResource",
+                "hasSource": {
+                    "@id": "http://www.ncbi.nlm.nih.gov/pubmed/7758106",
+                    "@type": "dctypes:Text",
+                    "format": "text/html",
+                    "http://purl.org/dc/terms/title": "beta-Amyloid precursor protein-deficient mice show reactive gliosis and decreased locomotor activity.",
+                    "http://purl.org/vocab/frbr/core#embodimentOf": {
+                        "http://purl.org/spar/fabio#hasPubMedId": "7758106",
+                        "http://purl.org/dc/terms/title": "beta-Amyloid precursor protein-deficient mice show reactive gliosis and decreased locomotor activity."
+                    }
+                },
+                "hasSelector": {
+                    "@type": "oa:TextQuoteSelector",
+                    "exact": "beta-amyloid precursor protein (APP)",
+                    "prefix": "In several pedigrees of early onset familial Alzheimer's disease (FAD), point mutations in the ",
+                    "suffix": " gene are genetically linked to the disease. This finding implicates APP in the pathogenesis of Alzheimer's disease in these individuals. To understand the in vivo function of APP and its processing, we have generated an APP-null mutation in mice. Homozy"
+                }
+            }
+        ]
+    }
+}
+```
+
 
