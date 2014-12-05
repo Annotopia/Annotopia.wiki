@@ -9,7 +9,7 @@ Test One, Open Annotation, No Permissions, Tagging
 |  Client |  Utopia |
 |  Motivation | tagging  |
 |  Target |  Text fragment |
-|  Bodies #| 1 Semantic Tags | 
+|  Bodies | 1 Semantic Tags | 
 |  Creator | Person  | 
 
 #### CURL
@@ -82,7 +82,7 @@ Test One, Open Annotation, No Permissions, Tagging
 |  Client |  Domeo |
 |  Motivation | tagging  |
 |  Target |  Text fragment |
-|  Bodies #| 2 Semantic Tags | 
+|  Bodies | 2 Semantic Tags | 
 |  Creator | Person  | 
 
 #### CURL
@@ -158,7 +158,7 @@ Test One, Open Annotation, No Permissions, Tagging
 |  Client |  Domeo |
 |  Motivation | tagging  |
 |  Target |  Image |
-|  Bodies #| 2 Semantic Tags | 
+|  Bodies | 2 Semantic Tags | 
 |  Creator | Person  | 
 
 #### CURL
