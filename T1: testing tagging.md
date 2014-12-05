@@ -6,7 +6,7 @@
 |---|---|
 |  Client |  Domeo |
 |  Motivation | tagging  |
-|  Bodies #| 2  | 
+|  Bodies #| 2 Semantic Tags | 
 |  Creator | Person  | 
 
 #### CURL
