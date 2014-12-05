@@ -1,4 +1,4 @@
-### 1. One semantic tag on a text fragment
+### 1. A semantic tag on a text fragment
 
 #### Summary
 
