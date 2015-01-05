@@ -9,7 +9,7 @@ Test Three, Open Annotation, No Permissions, Commenting
 |  Client |  Domeo |
 |  Motivation | Commenting  |
 |  Target |  Text fragment |
-|  Bodies | none | 
+|  Bodies | 1 Textual Body | 
 |  Creator | Person  | 
 
 #### CURL
