@@ -1,6 +1,6 @@
 Test Four, Open Annotation, No Permissions, Commenting and Tagging
 
-### 1. A comment on a text fragment
+### 1. A comment with tag on a text fragment
 
 #### Summary
 
