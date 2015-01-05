@@ -124,7 +124,7 @@ Indented:
 		}
 	}
 
-### 3. A comment on a text fragment
+### 3. Two comments on a text fragment
 
 #### Summary
 
