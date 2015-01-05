@@ -1,4 +1,4 @@
-Test One, Open Annotation, No Permissions, Commenting
+Test Three, Open Annotation, No Permissions, Commenting
 
 ### 1. A comment on a text fragment
 
