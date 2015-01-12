@@ -15,6 +15,9 @@ Annotopia uses the MySQL relation detabase for managing users, people, systems, 
 On Mac Os X 10.9.2
 * Follow these instructions http://www.macminivault.com/mysql-mavericks/
 
+When I am developing I usually create a MySQL database with:
+* CREATE DATABASE AnnotopiaDev DEFAULT CHARACTER SET utf8;
+
 #### Virtuoso Open Source 6.1.8 Installation 
 Virtuoso is the Triple Store that Annotopia uses to store annotation.
 
