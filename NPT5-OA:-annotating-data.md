@@ -1,4 +1,14 @@
-Test Five, Open Annotation, No Permissions, Annotaitons on data
+Test Five, Open Annotation, No Permissions, Annotations on data
+
+**Note**
+Database resources are identified by
+```
+{
+    "@id": "http://example.org/database/compounds",
+    "@type": "dctypes:Dataset",
+    "format": "annotopia/database"
+}
+```
 
 ### 1. A comment on a database
 
