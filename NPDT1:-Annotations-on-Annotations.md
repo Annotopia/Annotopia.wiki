@@ -1,4 +1,4 @@
-This tests a comment (from a discussion) made on an annotation.
+This tests a comment (from a discussion) made on an annotation. Both of them belonging to an Annotation Set.
 
 In this case the target is serialized by Domeo as:
 ```
