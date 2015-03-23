@@ -1,8 +1,8 @@
-The Annotopia external configuration file (Annotopia-config.properties) allows to externalize the configuration of the Annotopia server so that the code does not have to be re-build after each configuration change.
+The Annotopia external configuration file ([Annotopia-config.properties](https://github.com/Annotopia/Annotopia/blob/master/Annotopia-config.properties)) allows to externalize the configuration of the Annotopia server so that the code does not have to be re-build after each configuration change.
 
-What follows will need to be places in the same **Annotopia-config.properties** file. 
+What follows will need to be places in the same `Annotopia-config.properties` file. 
 
-**Note: The file will need to be places in the server classpath to be read at startup**.
+**Note: The file will need to be placed in the server classpath to be read at startup**.
 
 #### This server details
 
