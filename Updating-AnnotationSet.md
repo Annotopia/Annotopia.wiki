@@ -9,7 +9,7 @@ then you can amend that annotation set with a `PUT`.
 the body you must use for `PUT` does not match the one from `GET`. 
 
 The JSON document to submit must contain `apiKey` and `set`, which contains the modified
-annotation set, where the `Annotation` to modify MUST have the property `hasChanged: true`.
+annotation set, where the `Annotation` to modify/add MUST have the property `hasChanged: true`. (The remaining annotations are ignored)
 
 Example:
 
