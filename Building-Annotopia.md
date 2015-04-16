@@ -20,11 +20,12 @@ If you encounter the following error:
     - org.grails.plugins:spring-security-oauth2-provider:1.0.5.2
 
 You can resolve it by temporarily upgrading to Grails 2.4.4:
-    gvm install grails 2.4.4
+    `gvm install grails 2.4.4`
 
 Then running the build command again (which will fail):
-    grails war
+    `grails war`
 
 Then reverting back to Grails 2.2.1 and rebuilding:
+
     gvm use grails 2.2.1
     grails war
