@@ -12,6 +12,7 @@ The war file will be in the directory **AnnotopiaInstance/**
 
 ### Note
 If you encounter the following error:
+
     | Error Failed to resolve dependencies (Set log level to 'warn' in BuildConfig.groovy for more information):
 
     - org.grails.plugins:cache:1.1.1
