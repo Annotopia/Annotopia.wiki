@@ -9,43 +9,41 @@ replaced with a custom [System apiKey](http://localhost:8080/dashboard/listSyste
 
 ```json
 {
-    "apiKey": "164bb0e0-248f-11e4-8c21-0800200c9a66",
-    "set": {
-        "@context": "https://rawgit.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json",
-        "@type": "at:AnnotationSet",
-        "label": "Utopia set",
-        "annotations": [ 
-            { "@type": "oa:Annotation",
-              "hasBody": [
-                  {
-                      "@type": [
-                          "cnt:ContentAsText",
-                          "dctypes:Text"
-                      ],
-                      "format": "text/plain",
-                      "chars": "this is another example for page 5"
-                  }
-              ],
-              "hasTarget": [
-                  {
-                      "@id": "urn:uuid:e9d477a8-54cb-4479-aadf-054a5e778360",
-                      "@type": "oa:SpecificResource",
-                      "hasSource": {
-                          "@id": "https://github.com/annotopia",
-                          "@type": "dctypes:Text",
-                          "format": "text/html"
-                      },
-                      "hasSelector": {
-                          "@type": "oa:TextQuoteSelector",
-                          "exact": "DBpedia",
-                          "prefix": "Connector to ",
-                          "suffix": ""
-                      }
-                  }
-              ]
-          }
-        ]
-    }
+   "@context":"https://rawgit.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json",
+   "@type":"at:AnnotationSet",
+   "label":"Utopia set",
+   "annotations":[
+      {
+         "@type":"oa:Annotation",
+         "hasBody":[
+            {
+               "@type":[
+                  "cnt:ContentAsText",
+                  "dctypes:Text"
+               ],
+               "format":"text/plain",
+               "chars":"this is another example for page 5"
+            }
+         ],
+         "hasTarget":[
+            {
+               "@id":"urn:uuid:e9d477a8-54cb-4479-aadf-054a5e778360",
+               "@type":"oa:SpecificResource",
+               "hasSource":{
+                  "@id":"https://github.com/annotopia",
+                  "@type":"dctypes:Text",
+                  "format":"text/html"
+               },
+               "hasSelector":{
+                  "@type":"oa:TextQuoteSelector",
+                  "exact":"DBpedia",
+                  "prefix":"Connector to ",
+                  "suffix":""
+               }
+            }
+         ]
+      }
+   ]
 }
 ```
 
