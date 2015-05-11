@@ -1,11 +1,10 @@
+** NOTE the response format of this method is outdated and will soon change **
+
 # Creating a simple annotation set
 
 The below create a simple annotation set with a 
 [text quote selection](http://www.w3.org/TR/2014/WD-annotation-model-20141211/#text-quote-selector)
 of `DBPedia` with a `prefix` and an empty `suffix`.
-
-The `apiKey` below is the fixed test apiKey for the `admin` user and should be
-replaced with a custom [System apiKey](http://localhost:8080/dashboard/listSystems).
 
 ```json
 {
@@ -49,7 +48,7 @@ replaced with a custom [System apiKey](http://localhost:8080/dashboard/listSyste
 
 Submit as `Content-Type: application/json` to the equivalent http://localhost:8080/s/annotationset - e.g.
 
-    curl -i -XPOST -H "Content-Type: application/json" -d@annotation-set-simple.json http://localhost:8080/s/annotationset
+    curl -i -XPOST -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66" -H "Content-Type: application/json" -d@annotation-set-simple.json http://localhost:8080/s/annotationset
 
 
 The URI of the created Annotation Set is included in the response by looking for the JSON element with `@type: at:AnnotationSet`, e.g. 
