@@ -12,12 +12,12 @@
 * [Deploying in Tomcat 7](Deploying-in-Tomcat-7)
 
 ### Using Annotopia
-* [Authorization](Examples---Authorization)
+* [Overview](API---Overview)
 
 #### Annotation Sets
-* [Creating annotation sets](Examples---AnnotationSet---Creating)
-* [Updating annotation sets](Examples---AnnotationSet---Updating)
-* [Adding annotations to annotation sets](/Examples---AnnotationSet---Adding-Annotation)
+* [Creating annotation sets](API---Creating-Set)
+* [Updating annotation sets](API---Updating-Set)
+* [Adding annotations to annotation sets](API---Adding-Annotation-to-Set)
 
 ### Developing Annotopia
 
