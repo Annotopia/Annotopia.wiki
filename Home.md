@@ -13,6 +13,7 @@
 
 ### Using Annotopia
 * [Authorization](Examples---Authorization)
+
 #### Annotation Sets
 * [Creating annotation sets](Examples---AnnotationSet---Creating)
 * [Updating annotation sets](Examples---AnnotationSet---Updating)
