@@ -3,7 +3,7 @@
 Annotopia provides a [JSON-LD](http://json-ld.org/) API for creating and modifying annotations and annotation sets.
 
 ## Authorization
-Authorization is done using the `Authorization` header, using either an Annotopia API key, or an OAuth access token. Every request to the Annotopia API must be authorized.
+Every request to the Annotopia API must be authorized. Authorization is done using the `Authorization` header, using either an Annotopia API key, or an OAuth access token.
 
 ### API key
 ```
