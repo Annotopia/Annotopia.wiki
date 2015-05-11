@@ -11,9 +11,15 @@ Example:
 ```json
 {
    "@context":"https://rawgit.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json",
-   "@id":"http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A",
+   "@id":"http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A0",
    "@type":"at:AnnotationSet",
    "label":"Utopia set",
+   "createdBy":{
+      "@id":"urn:person:uuid:8a70347a4096d318014096d369481234",
+      "@type":"foaf:Person",
+      "label":"Dr. John Doe",
+      "name":"Dr. John Doe"
+   },
    "annotations":[
       {
          "@id":"urn:uuid:8e8d3ebf-c696-45be-8d1f-9df860c359ea",
