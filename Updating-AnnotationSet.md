@@ -1,16 +1,17 @@
 # Updating an annotation set
 
 If you have a URI for an existing annotation set,
-e.g. http://localhost:8080/s/annotationset/21B38805-54AD-4E77-839A-ED28A40EBC5F
+e.g. http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A
 from the [create annotation set example](Example-Creating-AnnotationSet), 
 then you can amend that annotation set with a `PUT`.
 
-Example:
+This is a complete replacement of the entire annotation set. Changes made to annotations within the set will be persisted. Any annotations not mentioned in the request body will be removed from the set.
 
+Example:
 ```json
 {
    "@context":"https://rawgit.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json",
-   "@id":"http://localhost:8080/s/annotationset/8C722E32-6E63-4517-907E-3A2899FAA321",
+   "@id":"http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A",
    "@type":"at:AnnotationSet",
    "label":"Utopia set",
    "annotations":[
@@ -51,7 +52,7 @@ Example:
 
 To submit this, you must `PUT` it to the annotation set URI with the `Content-Type: application/json`:
 
-    curl -i -X PUT http://localhost:8080/s/annotationset/8C722E32-6E63-4517-907E-3A2899FAA321 \
+    curl -i -X PUT http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A \
         -d @annotation-set-update.json \ 
         -H "Content-Type: application/json" \ 
         -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66"
@@ -67,7 +68,7 @@ Date: Mon, 11 May 2015 13:09:49 GMT
 
 ```json
 {
-   "@id":"http://localhost:8090/s/annotationset/8C722E32-6E63-4517-907E-3A2899FAA321",
+   "@id":"http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A0",
    "@type":"at:AnnotationSet",
    "annotations":[
       {
