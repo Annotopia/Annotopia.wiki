@@ -1,5 +1,7 @@
 # Updating an annotation set
 
+Update an entire annotation set and the annotations within.
+
 If you have a URI for an existing annotation set,
 e.g. http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A
 from the [create annotation set example](Example-Creating-AnnotationSet), 
