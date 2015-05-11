@@ -18,23 +18,23 @@ Details on how to get an OAuth token can be found here: https://github.com/commo
 ## Annotations
 
 #### Create Annotation
-    POST http://localhost:8090/s/annotation
+    POST /s/annotation
 #### Update Annotation
-    PUT http://localhost:8090/s/annotation/{id}
+    PUT /s/annotation/{id}
 #### Retrieve Annotation
-    GET http://localhost:8090/s/annotation/{id}
+    GET /s/annotation/{id}
 ### Delete Annotation
-    DELETE http://localhost:8090/s/annotation/{id}
+    DELETE /s/annotation/{id}
 
 ## Annotation Sets
 
 Annotation sets are collections of annotations.
 
 #### Create Annotation Set
-    POST http://localhost:8090/s/annotationset
+    POST /s/annotationset
 #### Update Annotation Set
-    PUT http://localhost:8090/s/annotationset/{id}
+    PUT /s/annotationset/{id}
 #### Retrieve Annotation Set
-    GET http://localhost:8090/s/annotationset/{id}
+    GET /s/annotationset/{id}
 #### Add Annotation To Set
-    POST http://localhost:8090/s/annotationset/{id}/annotations
+    POST /s/annotationset/{id}/annotations
