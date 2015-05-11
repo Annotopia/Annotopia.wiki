@@ -2,7 +2,7 @@
 
 * [Overview](http://www.slideshare.net/paolociccarese/annotopia-overview-by-paolo-ciccarese)
 
-### Using Annotopia
+### Setting Up Annotopia
 
 * [Setup for Annotopia] (Annotopia-Prerequisites)
 * [Cloning Annotopia](Cloning-Annotopia)
@@ -10,6 +10,9 @@
 * [Configure Annotopia](Annotopia-external-configuration)
 * [Deploying in Tomcat 6](Deploying-in-Tomcat-6)
 * [Deploying in Tomcat 7](Deploying-in-Tomcat-7)
+
+### Using Annotopia
+#### Annotation Sets
 * [Creating annotation set](Example-Creating-AnnotationSet)
 * [Updating annotation set](Updating-AnnotationSet)
 
