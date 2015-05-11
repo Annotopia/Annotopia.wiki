@@ -1,0 +1,11 @@
+# Authorization
+Authorization is done using the `Authorization` header, using either an Annotopia API key, or an OAuth access token.
+
+### API key
+```
+Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66
+```
+### OAuth token
+```
+Authorization: Bearer 0f4e88c6-39df-4c20-8c26-0fa51e26d841
+```
