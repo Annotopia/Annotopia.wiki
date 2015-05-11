@@ -68,173 +68,173 @@ Date: Mon, 11 May 2015 13:09:49 GMT
 
 ```json
 {
-   "@id":"http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A0",
-   "@type":"at:AnnotationSet",
-   "annotations":[
-      {
-         "@id":"http://localhost:8090/s/annotation/43215F8E-BD6E-4CA8-B488-A98C6F6A8F00",
-         "@type":"oa:Annotation",
-         "previousVersion":"urn:uuid:8e8d3ebf-c696-45be-8d1f-9df860c359ea",
-         "annotatedBy":null,
-         "hasBody":{
-            "@id":"http://localhost:8090/s/content/DA2C4C98-EB98-427A-B396-713AF9AA3954",
-            "@type":[
-               "cnt:ContentAsText",
-               "dctypes:Text"
-            ],
-            "format":"text/plain",
-            "previousVersion":"blank",
-            "chars":"this is yet another example for page 7"
-         },
-         "hasTarget":{
-            "@id":"http://localhost:8090/s/resource/EF227B0B-F5CC-4C6A-B747-E8D83FDEDD3B",
-            "@type":"oa:SpecificResource",
-            "previousVersion":"urn:uuid:0352648d-c80d-465d-a01a-c5dff31d4601",
-            "hasSelector":{
-               "@id":"_:b0",
-               "@type":"oa:TextQuoteSelector",
-               "exact":"page 7",
-               "prefix":"This example is from ",
-               "suffix":" at example.com"
-            },
-            "hasSource":{
-               "@id":"https://example.com/page5",
-               "@type":"dctypes:Text",
-               "format":"text/html"
-            }
-         }
+  "@id" : "http://localhost:8090/s/annotationset/6F6BF654-4ABE-40AD-9504-9D73C4CFD2A0",
+  "@type" : "at:AnnotationSet",
+  "annotations" : [ {
+    "@id" : "http://localhost:8090/s/annotation/6E8BB74C-23DC-48B3-900B-4F41519224F3",
+    "@type" : "oa:Annotation",
+    "previousVersion" : "urn:uuid:8e8d3ebf-c696-45be-8d1f-9df860c359ea",
+    "annotatedBy" : null,
+    "hasBody" : {
+      "@id" : "http://localhost:8090/s/content/D7DD9D21-1A2E-4EF4-A3CE-A9DD1AA00837",
+      "@type" : [ "dctypes:Text", "cnt:ContentAsText" ],
+      "format" : "text/plain",
+      "previousVersion" : "blank",
+      "chars" : "this is yet another example for page 7"
+    },
+    "hasTarget" : {
+      "@id" : "http://localhost:8090/s/resource/112B9C24-47BD-4E89-B866-33C7E5F89720",
+      "@type" : "oa:SpecificResource",
+      "previousVersion" : "urn:uuid:0352648d-c80d-465d-a01a-c5dff31d4601",
+      "hasSelector" : {
+        "@id" : "_:b0",
+        "@type" : "oa:TextQuoteSelector",
+        "exact" : "page 7",
+        "prefix" : "This example is from ",
+        "suffix" : " at example.com"
+      },
+      "hasSource" : {
+        "@id" : "https://example.com/page5",
+        "@type" : "dctypes:Text",
+        "format" : "text/html"
       }
-   ],
-   "createdBy":null,
-   "lastUpdateOn":"2015-05-11T14:09:48BST",
-   "label":"Utopia set",
-   "@context":{
-      "at":"http://purl.org/annotopia#",
-      "pav":"http://purl.org/pav/",
-      "oa":"http://www.w3.org/ns/oa#",
-      "lit":"http://www.example.org/lit-annotation-ns#",
-      "cnt":"http://www.w3.org/2011/content#",
-      "dc":"http://purl.org/dc/elements/1.1/",
-      "dcterms":"http://purl.org/dc/terms/",
-      "dctypes":"http://purl.org/dc/dcmitype/",
-      "foaf":"http://xmlns.com/foaf/0.1/",
-      "rdf":"http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-      "rdfs":"http://www.w3.org/2000/01/rdf-schema#",
-      "skos":"http://www.w3.org/2004/02/skos/core#",
-      "prov":"http://www.w3.org/ns/prov#",
-      "trig":"http://www.w3.org/2004/03/trix/rdfg-1/",
-      "xsd":"http://www.w3.org/2001/XMLSchema#",
-      "hasBody":{
-         "@id":"oa:hasBody",
-         "@type":"@id"
-      },
-      "hasTarget":{
-         "@id":"oa:hasTarget",
-         "@type":"@id"
-      },
-      "hasSource":{
-         "@id":"oa:hasSource",
-         "@type":"@id"
-      },
-      "hasSelector":{
-         "@id":"oa:hasSelector",
-         "@type":"@id"
-      },
-      "hasState":{
-         "@id":"oa:hasState",
-         "@type":"@id"
-      },
-      "hasScope":{
-         "@id":"oa:hasScope",
-         "@type":"@id"
-      },
-      "annotatedBy":{
-         "@id":"oa:annotatedBy",
-         "@type":"@id"
-      },
-      "serializedBy":{
-         "@id":"oa:serializedBy",
-         "@type":"@id"
-      },
-      "motivatedBy":{
-         "@id":"oa:motivatedBy",
-         "@type":"@id"
-      },
-      "equivalentTo":{
-         "@id":"oa:equivalentTo",
-         "@type":"@id"
-      },
-      "styledBy":{
-         "@id":"oa:styledBy",
-         "@type":"@id"
-      },
-      "cachedSource":{
-         "@id":"oa:cachedSource",
-         "@type":"@id"
-      },
-      "conformsTo":{
-         "@id":"dcterms:conformsTo",
-         "@type":"@id"
-      },
-      "default":{
-         "@id":"oa:default",
-         "@type":"@id"
-      },
-      "item":{
-         "@id":"oa:item",
-         "@type":"@id"
-      },
-      "first":{
-         "@id":"rdf:first",
-         "@type":"@id"
-      },
-      "rest":{
-         "@id":"rdf:rest",
-         "@type":"@id",
-         "@container":"@list"
-      },
-      "chars":"cnt:chars",
-      "bytes":"cnt:bytes",
-      "format":"dc:format",
-      "annotatedAt":"oa:annotatedAt",
-      "serializedAt":"oa:serializedAt",
-      "when":"oa:when",
-      "value":"rdf:value",
-      "start":"oa:start",
-      "end":"oa:end",
-      "exact":"oa:exact",
-      "prefix":"oa:prefix",
-      "suffix":"oa:suffix",
-      "label":"rdfs:label",
-      "name":"foaf:name",
-      "mbox":"foaf:mbox",
-      "styleClass":"oa:styleClass",
-      "createdAt":"pav:createdAt",
-      "createdBy":{
-         "@id":"pav:createdBy",
-         "@type":"@id"
-      },
-      "createdWith":{
-         "@id":"pav:createdWith",
-         "@type":"@id"
-      },
-      "lastUpdateOn":"pav:lastUpdateOn",
-      "version":"pav:version",
-      "previousVersion":"pav:previousVersion",
-      "description":"dcterms:description",
-      "targets":"at:targets",
-      "hasChanged":"at:hasChanged",
-      "annotations":{
-         "@id":"at:annotations",
-         "@type":"@id",
-         "@container":"@set"
-      },
-      "permissions":"at:permissions",
-      "read":"at:read",
-      "admin":"at:admin",
-      "update":"at:update",
-      "delete":"at:delete",
-      "comment":"at:comment"
-   }
+    }
+  } ],
+  "createdBy" : {
+    "@id" : "urn:person:uuid:8a70347a4096d318014096d369481234",
+    "@type" : "foaf:Person",
+    "label" : "Dr. John Doe",
+    "name" : "Dr. John Doe"
+  },
+  "lastUpdateOn" : "2015-05-11T14:19:59BST",
+  "label" : "Utopia set",
+  "@context" : {
+    "at" : "http://purl.org/annotopia#",
+    "pav" : "http://purl.org/pav/",
+    "oa" : "http://www.w3.org/ns/oa#",
+    "lit" : "http://www.example.org/lit-annotation-ns#",
+    "cnt" : "http://www.w3.org/2011/content#",
+    "dc" : "http://purl.org/dc/elements/1.1/",
+    "dcterms" : "http://purl.org/dc/terms/",
+    "dctypes" : "http://purl.org/dc/dcmitype/",
+    "foaf" : "http://xmlns.com/foaf/0.1/",
+    "rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs" : "http://www.w3.org/2000/01/rdf-schema#",
+    "skos" : "http://www.w3.org/2004/02/skos/core#",
+    "prov" : "http://www.w3.org/ns/prov#",
+    "trig" : "http://www.w3.org/2004/03/trix/rdfg-1/",
+    "xsd" : "http://www.w3.org/2001/XMLSchema#",
+    "hasBody" : {
+      "@id" : "oa:hasBody",
+      "@type" : "@id"
+    },
+    "hasTarget" : {
+      "@id" : "oa:hasTarget",
+      "@type" : "@id"
+    },
+    "hasSource" : {
+      "@id" : "oa:hasSource",
+      "@type" : "@id"
+    },
+    "hasSelector" : {
+      "@id" : "oa:hasSelector",
+      "@type" : "@id"
+    },
+    "hasState" : {
+      "@id" : "oa:hasState",
+      "@type" : "@id"
+    },
+    "hasScope" : {
+      "@id" : "oa:hasScope",
+      "@type" : "@id"
+    },
+    "annotatedBy" : {
+      "@id" : "oa:annotatedBy",
+      "@type" : "@id"
+    },
+    "serializedBy" : {
+      "@id" : "oa:serializedBy",
+      "@type" : "@id"
+    },
+    "motivatedBy" : {
+      "@id" : "oa:motivatedBy",
+      "@type" : "@id"
+    },
+    "equivalentTo" : {
+      "@id" : "oa:equivalentTo",
+      "@type" : "@id"
+    },
+    "styledBy" : {
+      "@id" : "oa:styledBy",
+      "@type" : "@id"
+    },
+    "cachedSource" : {
+      "@id" : "oa:cachedSource",
+      "@type" : "@id"
+    },
+    "conformsTo" : {
+      "@id" : "dcterms:conformsTo",
+      "@type" : "@id"
+    },
+    "default" : {
+      "@id" : "oa:default",
+      "@type" : "@id"
+    },
+    "item" : {
+      "@id" : "oa:item",
+      "@type" : "@id"
+    },
+    "first" : {
+      "@id" : "rdf:first",
+      "@type" : "@id"
+    },
+    "rest" : {
+      "@id" : "rdf:rest",
+      "@type" : "@id",
+      "@container" : "@list"
+    },
+    "chars" : "cnt:chars",
+    "bytes" : "cnt:bytes",
+    "format" : "dc:format",
+    "annotatedAt" : "oa:annotatedAt",
+    "serializedAt" : "oa:serializedAt",
+    "when" : "oa:when",
+    "value" : "rdf:value",
+    "start" : "oa:start",
+    "end" : "oa:end",
+    "exact" : "oa:exact",
+    "prefix" : "oa:prefix",
+    "suffix" : "oa:suffix",
+    "label" : "rdfs:label",
+    "name" : "foaf:name",
+    "mbox" : "foaf:mbox",
+    "styleClass" : "oa:styleClass",
+    "createdAt" : "pav:createdAt",
+    "createdBy" : {
+      "@id" : "pav:createdBy",
+      "@type" : "@id"
+    },
+    "createdWith" : {
+      "@id" : "pav:createdWith",
+      "@type" : "@id"
+    },
+    "lastUpdateOn" : "pav:lastUpdateOn",
+    "version" : "pav:version",
+    "previousVersion" : "pav:previousVersion",
+    "description" : "dcterms:description",
+    "targets" : "at:targets",
+    "hasChanged" : "at:hasChanged",
+    "annotations" : {
+      "@id" : "at:annotations",
+      "@type" : "@id",
+      "@container" : "@set"
+    },
+    "permissions" : "at:permissions",
+    "read" : "at:read",
+    "admin" : "at:admin",
+    "update" : "at:update",
+    "delete" : "at:delete",
+    "comment" : "at:comment"
+  }
 }
 ```
