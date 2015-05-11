@@ -32,9 +32,12 @@ Annotation sets are collections of annotations.
 
 #### Create Annotation Set
     POST /s/annotationset
+https://github.com/Annotopia/Annotopia/wiki/API---Creatin-Set
 #### Update Annotation Set
     PUT /s/annotationset/{id}
+https://github.com/Annotopia/Annotopia/wiki/API---Updating-Set
 #### Retrieve Annotation Set
     GET /s/annotationset/{id}
 #### Add Annotation To Set
     POST /s/annotationset/{id}/annotations
+https://github.com/Annotopia/Annotopia/wiki/API---Adding-Annotation-to-Set
