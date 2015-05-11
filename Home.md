@@ -13,8 +13,9 @@
 
 ### Using Annotopia
 #### Annotation Sets
-* [Creating annotation set](Example-Creating-AnnotationSet)
-* [Updating annotation set](Updating-AnnotationSet)
+* [Creating annotation sets](Examples---AnnotationSet---Creating)
+* [Updating annotation sets](Examples---AnnotationSet---Updating)
+* [Adding annotations to annotation sets](/Examples---AnnotationSet---Adding-Annotation)
 
 ### Developing Annotopia
 
