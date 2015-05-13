@@ -6,10 +6,10 @@ of `DBPedia` with a `prefix` and an empty `suffix`.
 
 ```
 curl -i -XPOST http://localhost:8090/s/annotationset \
-     -H "Content-Type: application/json" -d@annotation-set-simple.json \ 
-     -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66" \               
+     -H "Content-Type: application/json" -d@annotation-set-simple.json \
+     -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66"
 ```
-
+annotation-set-simple.json:
 ```json
 {
    "@context":"https://rawgit.com/Annotopia/AtSmartStorage/master/web-app/data/AnnotopiaContext.json",
