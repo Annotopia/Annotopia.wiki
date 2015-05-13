@@ -1,5 +1,3 @@
-** NOTE the response format of this method is outdated and will soon change **
-
 # Creating a simple annotation set
 
 The below create a simple annotation set with a 
