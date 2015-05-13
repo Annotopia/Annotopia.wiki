@@ -1,6 +1,6 @@
 # Creating a simple annotation set
 
-The below create a simple annotation set with a 
+The example below creates a simple annotation set containing a single annotation, a 
 [text quote selection](http://www.w3.org/TR/2014/WD-annotation-model-20141211/#text-quote-selector)
 of `DBPedia` with a `prefix` and an empty `suffix`.
 
@@ -50,8 +50,7 @@ curl -i -XPOST http://localhost:8090/s/annotationset \
 }
 ```
 
-The URI of the created Annotation Set is included in the response by looking for the JSON element with `@type: at:AnnotationSet`, e.g. 
-http://localhost:8090/s/annotationset/187FDE5F-4CEB-41BB-8639-9EE6FC153CEC below.
+The URI of the created Annotation Set is included in the response by looking for the JSON element with `@type: at:AnnotationSet`, e.g. `http://localhost:8090/s/annotationset/187FDE5F-4CEB-41BB-8639-9EE6FC153CEC` below.
 
 
 ```
@@ -242,7 +241,7 @@ Date: Wed, 13 May 2015 13:33:44 GMT
 
 # Identifiers
 
-Any annotation identifiers used in the POST-ed message will be replaced with 
+Any annotation identifiers used in the POSTed message will be replaced with 
 a local URI minted by Annotopia. For example, above we submitted a
 `oa:SpecificResource` with the `@id: urn:uuid:e9d477a8-54cb-4479-aadf-054a5e778360`,
 but in the created annotation set, Annotopia replaced this URI 
@@ -268,8 +267,7 @@ The safest `@id` to use when uploading is a randomly generated
 
 # Retrieving an annotation set
 
-To retrieve an annotation set, you need to append the equivalent of `?apiKey=164bb0e0-248f-11e4-8c21-0800200c9a66` of the 
-returned annotation set URI.
+To retrieve an annotation set, simply perform a GET request on the annotation set's URI.
 
 ```
 $ curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66" http://localhost:8090/s/annotationset/187FDE5F-4CEB-41BB-8639-9EE6FC153CEC
