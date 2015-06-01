@@ -1,6 +1,6 @@
 ## Draft API for storing and retrieving micropublications
 
-_This is a draft of a suggested API. See also issue #22._
+_This is a draft of a suggested API. See also [issue #22](../issues/22)._
 
 ## Storing micropublications
 
