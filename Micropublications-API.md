@@ -248,8 +248,8 @@ Returns a JSON concatenation of the matching `hasBody` objects (e.g. the micropu
   {   "@context": {
         "mp": "http://purl.org/mp/",
         "ex": "http://www.example.com/micropublication/ex2/",
-        "...": "...",
-      }
+        "...": "..."
+      },
       "@id": "ex:MP2",
       "@type": "mp:Micropublication",
       "mp:argues": "ex:C2",
