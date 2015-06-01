@@ -128,12 +128,36 @@ where `micropublications-1-annotation.jsonld` contains:
    "annotatedAt":"2015-05-20T01:17:00+0200",
    "serializedBy": "http://orcid.org/0000-0001-9842-9718",
    "serializedAt":"2015-05-20T01:17:00+0200",
-   "hasTarget": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616"
+   "hasTarget": 
+      {
+         "@id":"urn:uuid:796dfe13-a539-47e2-8697-4b1596700769",
+         "@type":"oa:SpecificResource",
+         "hasSelector":{
+            "@type":"oa:TextQuoteSelector",
+            "exact":"rapamycin, an inhibitor of the mTOR pathway",
+            "prefix":"long-term treatment with ",
+            "suffix":" [5], or ablation of the mTOR target S6K1"
+         },
+         "hasSource":{
+            "@id":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616",
+            "@type":"dctypes:Text",
+            "format":"text/html",
+            "http://purl.org/vocab/frbr/core#embodimentOf": {
+               "http://prismstandard.org/namespaces/basic/2.0/doi":"10.1371/journal.pone.0009979"
+            }
+         }
+      }
 }
 ```
 ## Retrieving micropublications
 
-Micropublications will be returned as part of the regular [annotation set API](API---Overview#annotation-sets).
+Micropublications will be returned as part of the regular [annotation set API](API---Overview#annotation-sets):
+
+```bash
+curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66"   \
+    http://annotopia.cs.man.ac.uk:80/s/annotationset/187FDE5F-4CEB-41BB-8639-9EE6FC153CEC/
+```
+
 
 Additionally, micropublications for a given document should be retrievable through a new API `GET /s/body?tgtUrl=${doc-uri}`.
 
@@ -143,10 +167,10 @@ For example:
 
 ```bash
 curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66"   \
-    -X GET http://annotopia.cs.man.ac.uk:80/s/body?tgtUrl=http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616 /
+    http://annotopia.cs.man.ac.uk:80/s/body?tgtUrl=http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616 /
 ```
 
-Returns a JSON concatenation of the matching `hasBody` objects (e.g. the micropublications):
+This returns a JSON concatenation of the matching `hasBody` objects (e.g. the micropublications), without the wrapping `oa:Annotation`.  
 
 ```json
 [
@@ -258,4 +282,6 @@ Returns a JSON concatenation of the matching `hasBody` objects (e.g. the micropu
   { "..": ".." }
 ] 
 ```
+
+If a reasonable JSON-LD Framing for Micropublications can't be agreed (TODO), then the server may instead store those `hasBody` object as JSON in a file/database/literal, and thus they are concatinated exactly as `POST`ed (without much of validation or merging), and thus each element of the outer `[]` has their own `@context` which is allowed by JSON-LD (it would however be be highly repetitive).
 
