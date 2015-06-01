@@ -15,6 +15,7 @@ curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a6
 
 where `micropublications-1-annotation.jsonld` contains:
 
+**TODO:** Align example below closer to existing [Domeo micropublication](https://gist.github.com/stain/96d4c86663ba275c447f)
 
 ```json
 {
