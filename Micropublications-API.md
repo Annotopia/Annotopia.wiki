@@ -290,3 +290,18 @@ This returns a JSON concatenation of the matching `hasBody` objects (e.g. the mi
 
 If a reasonable JSON-LD Framing for Micropublications can't be agreed (TODO), then the server may instead store those `hasBody` object as JSON in a file/database/literal, and thus they are concatinated exactly as `POST`ed (without much of validation or merging), and thus each element of the outer `[]` has their own `@context` which is allowed by JSON-LD (it would however be be highly repetitive).
 
+## Querying micropublications
+
+Micropublications can also be queried through the SPARQL endpoint backing Annotopia (e.g. http://annotopia.cs.man.ac.uk:8890/sparql/) This is not normally exposed, but can be used to do structured queries across micropublication bodies, e.g.:
+
+```sparql
+PREFIX mp: <http://purl.org/mp/>
+
+SELECT ?statement ?doc WHERE {
+  ?mp a mp:Micropublication ;
+      mp:represents ?doc ;
+      mp:asserts [ mp:statement ?statement ] .
+}
+```
+
+ 
