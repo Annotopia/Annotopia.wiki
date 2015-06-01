@@ -122,7 +122,7 @@ where `micropublications-1-annotation.jsonld` contains:
          "obo:INO_0000736",
          "obo:CHEBI_9168"
       ],
-      "mp:represents":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616",
+      "mp:represents":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616/",
       "rdfs:label":"MP1: MP Example 1"
    },
    "motivatedBy":"oa:describing",
@@ -144,7 +144,7 @@ where `micropublications-1-annotation.jsonld` contains:
          "suffix":" [5], or ablation of the mTOR target S6K1"
       },
       "hasSource":{
-         "@id":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616",
+         "@id":"http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616/",
          "@type":"dctypes:Text",
          "format":"text/html",
          "http://purl.org/vocab/frbr/core#embodimentOf":{
@@ -172,7 +172,7 @@ For example:
 
 ```bash
 curl -i -H "Authorization: annotopia-api-key 164bb0e0-248f-11e4-8c21-0800200c9a66"   \
-    http://annotopia.cs.man.ac.uk:80/s/body?tgtUrl=http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616 /
+    http://annotopia.cs.man.ac.uk:80/s/body?tgtUrl=http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616/ /
 ```
 
 This returns a JSON concatenation of the matching `hasBody` objects (e.g. the micropublications), without the wrapping `oa:Annotation`.  
@@ -270,7 +270,7 @@ This returns a JSON concatenation of the matching `hasBody` objects (e.g. the mi
         "obo:INO_0000736",
         "obo:CHEBI_9168"
       ],
-      "mp:represents": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616",
+      "mp:represents": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848616/",
       "rdfs:label": "MP1: MP Example 1"
   },
 
