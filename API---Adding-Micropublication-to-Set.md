@@ -2,6 +2,8 @@
 
 Create a single annotation whose payload is a micropublication, and add it to a given set.
 
+Note that this is functionally identical to [adding a normal annotation to a set](API---Adding-Annotation-to-Set), just the "hasBody" property differs.
+
 `curl` example, assuming an annotation set exists with ID `A1AE5DCC-9971-4E34-953D-A441FD6AC476`, and a valid API key exists `164bb0e0-248f-11e4-8c21-0800200c9a66`:
 
 ```
