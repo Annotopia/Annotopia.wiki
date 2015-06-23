@@ -47,7 +47,8 @@ Annotation sets are collections of annotations.
 
 [Micropublications](http://www.jbiomedsem.com/content/5/1/28) can be created in the same way as any other annotation, but with the body of the annotation structured as a single-graph micropublication.
 
-An example annotation with a micropublication body can be found here:
+An example of creating an annotation with a micropublication body can be found here:
+[Example](API---Adding-Micropublication-to-Set)
 
 A special endpoint exists to retrieve micropublications on a specific document, without their wrapping annotations:
 
