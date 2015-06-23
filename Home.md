@@ -12,7 +12,7 @@
 * [Deploying in Tomcat 7](Deploying-in-Tomcat-7)
 
 ### Using Annotopia
-* [Overview](API---Overview)
+* [API Overview](API---Overview)
 
 #### Annotation Sets
 * [Creating annotation sets](API---Creating-Set)
