@@ -41,3 +41,15 @@ Annotation sets are collections of annotations.
 #### Add Annotation To Set
     POST /s/annotationset/{id}/annotations
 [Example](API---Adding-Annotation-to-Set)
+
+
+## Micropublications
+
+[Micropublications](http://www.jbiomedsem.com/content/5/1/28) can be created in the same way as any other annotation, but with the body of the annotation structured as a single-graph micropublication.
+
+An example annotation with a micropublication body can be found here:
+
+A special endpoint exists to retrieve micropublications on a specific document, without their wrapping annotations:
+
+#### Retrieve Micropublications for a specific target
+    GET /s/micropublication?tgtUrl={url}
